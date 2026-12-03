@@ -8,11 +8,15 @@ function App() {
   return (
     <>
       <BrowserRouter>
-        <Navbar />
-        <Routes>
-          <Route path='/login' element={<Login />} />
-          <Route path='/register' element={<Register />} />
-        </Routes>
+        <div className="min-h-screen flex flex-col ">
+          <Navbar />
+          <main className="flex-1 flex flex-col ">
+            <Routes>
+              <Route path='/login' element={<Login />} />
+              <Route path='/register' element={<Register />} />
+            </Routes>
+          </main>
+        </div>
       </BrowserRouter>
     </>
   )
